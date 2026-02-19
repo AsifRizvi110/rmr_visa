@@ -1,0 +1,9 @@
+
+{
+  "name": "RMR Visa Consultancy",
+  "description": "A premium visa consultancy website specializing in Arab country visas with a dark luxury aesthetic and AI-powered visa assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
